@@ -26,13 +26,13 @@ export default function Hero({ onOpenCallback }: HeroProps) {
         <div className="max-w-3xl">
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
             Create Your 
-            <span className="text-terracotta"> Boho</span>
-            <br />Dream
+            <span className="text-terracotta"> Dream</span>
+            <br />Home
             <span className="text-sage-green"> Sanctuary</span>
           </h1>
           <p className="text-xl text-gray-200 mb-8 leading-relaxed">
-            Serene Spaces brings authentic bohemian interior design to Odisha. Founded by Bishwas & Bibek Pattnaik, 
-            we craft warm, earthy spaces that embrace natural beauty and free-spirited living.
+            Serene Spaces brings authentic interior design to Odisha. Founded by Bishwas & Bibek Pattnaik, 
+            we craft warm, earthy spaces that embrace natural beauty and timeless style.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button 
@@ -40,7 +40,7 @@ export default function Hero({ onOpenCallback }: HeroProps) {
               className="bg-terracotta text-white px-8 py-4 text-lg font-semibold hover:bg-burnt-orange transition-all transform hover:scale-105"
               data-testid="button-explore-designs"
             >
-              Explore Boho Designs
+              Explore Our Designs
             </Button>
             <Button 
               onClick={onOpenCallback}
@@ -48,7 +48,7 @@ export default function Hero({ onOpenCallback }: HeroProps) {
               className="border-2 border-sage-green text-sage-green px-8 py-4 text-lg font-semibold hover:bg-sage-green hover:text-white transition-all bg-transparent"
               data-testid="button-free-consultation"
             >
-              Book Free Consultation
+              Get Free Consultation
             </Button>
           </div>
         </div>

@@ -7,14 +7,14 @@ export default function CaseStudies() {
 
   const caseStudies = [
     {
-      title: "Boho Kitchen Transformation",
+      title: "Modern Kitchen Transformation",
       location: "Bhubaneswar, Odisha",
       client: "The Sharma Family",
       duration: "6 weeks",
       budget: "₹4.5 Lakh",
       area: "180 sq ft",
-      challenge: "Transform a cramped, outdated kitchen into a functional boho paradise with natural materials and warm earth tones.",
-      solution: "We opened up the space by removing a non-load bearing wall, added custom terracotta backsplash, natural wood cabinets, and brass fixtures to create a warm, inviting bohemian kitchen.",
+      challenge: "Transform a cramped, outdated kitchen into a functional modern space with natural materials and warm earth tones.",
+      solution: "We opened up the space by removing a non-load bearing wall, added custom terracotta backsplash, natural wood cabinets, and brass fixtures to create a warm, inviting modern kitchen.",
       beforeImage: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
       afterImage: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
       features: [
@@ -26,19 +26,19 @@ export default function CaseStudies() {
         "Warm LED lighting system"
       ],
       testimonial: {
-        text: "Our kitchen went from being the least favorite room to the heart of our home. The boho design perfectly reflects our lifestyle!",
+        text: "Our kitchen went from being the least favorite room to the heart of our home. The natural design perfectly reflects our lifestyle!",
         author: "Priya Sharma"
       }
     },
     {
-      title: "Serene Bedroom Sanctuary",
+      title: "Elegant Bedroom Sanctuary",
       location: "Cuttack, Odisha",
       client: "Rajesh & Meera Patel",
       duration: "4 weeks",
       budget: "₹3.2 Lakh",
       area: "220 sq ft",
-      challenge: "Create a peaceful, boho-chic bedroom retreat with natural textures and calming earth tones for better sleep and relaxation.",
-      solution: "We introduced a neutral color palette with terracotta accents, natural fiber textiles, low wooden furniture, and abundant plants to create a serene bohemian sanctuary.",
+      challenge: "Create a peaceful, elegant bedroom retreat with natural textures and calming earth tones for better sleep and relaxation.",
+      solution: "We introduced a neutral color palette with terracotta accents, natural fiber textiles, low wooden furniture, and abundant plants to create a serene natural sanctuary.",
       beforeImage: "https://images.unsplash.com/photo-1582037928769-181f2644ecb7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
       afterImage: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
       features: [
@@ -55,14 +55,14 @@ export default function CaseStudies() {
       }
     },
     {
-      title: "Boho Living Room Makeover",
+      title: "Modern Living Room Makeover",
       location: "Puri, Odisha",
       client: "The Das Family",
       duration: "5 weeks",
       budget: "₹6.8 Lakh",
       area: "320 sq ft",
-      challenge: "Transform a formal, sterile living room into a cozy, eclectic boho space perfect for family gatherings and entertaining.",
-      solution: "We created distinct seating areas using low furniture, layered textiles, and natural materials while incorporating vibrant artwork and plants for that perfect boho vibe.",
+      challenge: "Transform a formal, sterile living room into a cozy, eclectic modern space perfect for family gatherings and entertaining.",
+      solution: "We created distinct seating areas using low furniture, layered textiles, and natural materials while incorporating vibrant artwork and plants for that perfect natural vibe.",
       beforeImage: "https://images.unsplash.com/photo-1588471980726-8346cb477a33?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
       afterImage: "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
       features: [
@@ -98,7 +98,7 @@ export default function CaseStudies() {
             Project Case Studies
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Explore our detailed project transformations and see how we bring bohemian dreams to life across Odisha.
+            Explore our detailed project transformations and see how we bring interior design dreams to life across Odisha.
           </p>
         </div>
 
@@ -233,7 +233,7 @@ export default function CaseStudies() {
               Ready for Your Own Transformation?
             </h4>
             <p className="text-gray-600 mb-6">
-              Let's create your unique boho sanctuary. Start with a free consultation today.
+              Let's create your unique dream sanctuary. Start with a free consultation today.
             </p>
             <Button 
               onClick={() => {

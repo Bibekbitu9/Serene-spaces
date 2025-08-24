@@ -112,7 +112,7 @@ export default function ConsultationBooking() {
             Book Your Free Design Consultation
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Get personalized design advice from our boho interior experts. Choose the consultation type that works best for you.
+            Get personalized design advice from our interior design experts. Choose the consultation type that works best for you.
           </p>
         </div>
 
@@ -308,7 +308,7 @@ export default function ConsultationBooking() {
               <div className="flex items-center text-sage-green">
                 <CheckCircle className="mr-2 w-5 h-5" />
                 <p className="text-sm">
-                  <strong>What to expect:</strong> We'll discuss your style preferences, space requirements, timeline, and budget to create a personalized design plan for your boho dream home.
+                  <strong>What to expect:</strong> We'll discuss your style preferences, space requirements, timeline, and budget to create a personalized design plan for your dream home.
                 </p>
               </div>
             </div>

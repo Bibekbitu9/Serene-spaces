@@ -71,9 +71,9 @@ export default function Contact() {
     <section id="contact" className="py-20 bg-gray-100">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Let's Create Your Boho Paradise</h2>
+          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Let's Create Your Dream Paradise</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Ready to transform your space into a bohemian sanctuary? Contact us today for a free consultation and let's bring your boho dreams to life.
+            Ready to transform your space into a beautiful sanctuary? Contact us today for a free consultation and let's bring your dreams to life.
           </p>
         </div>
 
@@ -98,9 +98,9 @@ export default function Contact() {
                   <Users className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg text-gray-800">Boho Design Experts</h4>
+                  <h4 className="font-semibold text-lg text-gray-800">Design Experts</h4>
                   <p className="text-gray-600">Bishwas Pattnaik & Bibek Pattnaik</p>
-                  <p className="text-sm text-gray-500">Bohemian Interior Specialists</p>
+                  <p className="text-sm text-gray-500">Interior Design Specialists</p>
                 </div>
               </div>
 
@@ -262,14 +262,14 @@ export default function Contact() {
                 className="w-full bg-gradient-to-r from-terracotta to-burnt-orange text-white py-4 text-lg font-semibold hover:from-burnt-orange hover:to-terracotta transition-all transform hover:scale-105 shadow-lg"
                 data-testid="button-submit-callback-request"
               >
-                {submitMutation.isPending ? 'Submitting...' : 'Start My Boho Journey →'}
+                {submitMutation.isPending ? 'Submitting...' : 'Start My Design Journey →'}
               </Button>
             </form>
 
             <div className="mt-6 p-4 bg-warm-cream rounded-lg">
               <p className="text-sm text-gray-600 flex items-center">
                 <Shield className="text-sage-green mr-2 w-4 h-4" />
-                Your information is secure and will only be used to contact you about your bohemian interior design journey.
+                Your information is secure and will only be used to contact you about your interior design journey.
               </p>
             </div>
           </div>
