@@ -39,7 +39,7 @@ export default function Header({ onOpenCallback }: HeaderProps) {
             </div>
             <div>
               <h1 className="text-2xl font-bold text-earthy-brown">Serene Spaces</h1>
-              <p className="text-sm text-sage-green">Bohemian Interior Design</p>
+              <p className="text-sm text-sage-green">Interior Design Studio</p>
             </div>
           </div>
           

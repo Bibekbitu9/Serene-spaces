@@ -71,7 +71,7 @@ export default function Manufacturing() {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-earthy-brown mb-4">Artisan Craftsmanship & Manufacturing</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Our workshop combines traditional craftsmanship with modern techniques to create beautiful, sustainable bohemian furniture using natural materials and artisan skills.
+            Our workshop combines traditional craftsmanship with modern techniques to create beautiful, sustainable furniture using natural materials and artisan skills.
           </p>
         </div>
 
@@ -168,7 +168,7 @@ export default function Manufacturing() {
         <div className="text-center">
           <div className="bg-gradient-to-r from-terracotta to-burnt-orange rounded-2xl p-8 text-white">
             <h3 className="text-3xl font-bold mb-4">Visit Our Artisan Workshop</h3>
-            <p className="text-xl mb-6">Experience the magic of traditional craftsmanship and see how we create beautiful, sustainable boho furniture by hand.</p>
+            <p className="text-xl mb-6">Experience the magic of traditional craftsmanship and see how we create beautiful, sustainable furniture by hand.</p>
             <Button 
               onClick={scheduleFactoryVisit}
               className="bg-white text-terracotta hover:bg-soft-beige transition-colors font-semibold"

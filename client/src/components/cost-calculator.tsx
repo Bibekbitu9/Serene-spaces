@@ -41,7 +41,7 @@ export default function CostCalculator() {
     { id: "3d-design", name: "3D Design & Visualization", price: 15000 },
     { id: "furniture", name: "Custom Furniture", price: 50000 },
     { id: "lighting", name: "Lighting Design", price: 20000 },
-    { id: "textiles", name: "Boho Textiles & Fabrics", price: 25000 },
+    { id: "textiles", name: "Premium Textiles & Fabrics", price: 25000 },
     { id: "plants", name: "Indoor Plant Styling", price: 8000 },
     { id: "artwork", name: "Wall Art & Decor", price: 15000 },
     { id: "installation", name: "Complete Installation", price: 30000 }
@@ -119,10 +119,10 @@ export default function CostCalculator() {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-earthy-brown mb-4">
-            Boho Design Cost Calculator
+            Interior Design Cost Calculator
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Get an instant estimate for your bohemian interior design project. Customize your requirements to see detailed pricing.
+            Get an instant estimate for your interior design project. Customize your requirements to see detailed pricing.
           </p>
         </div>
 
@@ -298,7 +298,7 @@ export default function CostCalculator() {
               <div className="text-center py-12">
                 <Home className="text-gray-300 w-16 h-16 mx-auto mb-4" />
                 <p className="text-gray-500">
-                  Fill in your project details to see the estimated cost for your boho interior design.
+                  Fill in your project details to see the estimated cost for your interior design project.
                 </p>
               </div>
             )}
@@ -311,7 +311,7 @@ export default function CostCalculator() {
             <CheckCircle className="text-sage-green w-8 h-8 mx-auto mb-3" />
             <h4 className="font-semibold text-earthy-brown mb-2">Free Consultation</h4>
             <p className="text-sm text-gray-600">
-              Get expert advice on your boho design project at no cost.
+              Get expert advice on your design project at no cost.
             </p>
           </div>
           <div className="bg-white rounded-xl p-6 text-center">

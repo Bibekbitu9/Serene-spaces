@@ -128,7 +128,7 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
             <div className="text-center">
               <Star className="mx-auto text-6xl text-terracotta mb-6" />
               <h3 className="text-3xl font-bold text-gray-800 mb-4">
-                Your Boho Style: <span className="text-terracotta">{result.style}</span>
+                Your Style: <span className="text-terracotta">{result.style}</span>
               </h3>
               <p className="text-lg text-gray-600 mb-8">
                 {result.description}
@@ -139,7 +139,7 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
                   className="bg-terracotta text-white hover:bg-burnt-orange transition-colors"
                   data-testid="button-view-recommended-designs"
                 >
-                  View Boho Designs
+                  View Recommended Designs
                 </Button>
                 <Button 
                   onClick={() => onOpenCallback?.(result.style)}
@@ -147,7 +147,7 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
                   className="border-2 border-sage-green text-sage-green hover:bg-sage-green hover:text-white transition-colors"
                   data-testid="button-get-personal-consultation"
                 >
-                  Get Boho Consultation
+                  Get Personal Consultation
                 </Button>
               </div>
             </div>
@@ -161,9 +161,9 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
     <section id="quiz" className="py-20 bg-gray-100">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Discover Your Boho Style</h2>
+          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Discover Your Design Style</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Take our interactive quiz to discover what bohemian design style resonates with your soul. Get personalized recommendations from our boho experts.
+            Take our interactive quiz to discover what interior design style resonates with your personality. Get personalized recommendations from our design experts.
           </p>
         </div>
 

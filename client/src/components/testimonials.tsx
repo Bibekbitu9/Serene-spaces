@@ -6,7 +6,7 @@ export default function Testimonials() {
       name: "Priya Sharma",
       location: "Bhubaneswar",
       rating: 5,
-      text: "Serene Spaces transformed our kitchen into a warm, inviting space that reflects our family's bohemian lifestyle. The earthy tones and natural textures they chose are absolutely perfect!",
+      text: "Serene Spaces transformed our kitchen into a warm, inviting space that reflects our family's natural lifestyle. The earthy tones and natural textures they chose are absolutely perfect!",
       project: "Kitchen Renovation",
       image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150"
     },
@@ -14,7 +14,7 @@ export default function Testimonials() {
       name: "Rajesh & Meera Patel",
       location: "Cuttack",
       rating: 5,
-      text: "Working with Bishwas and Bibek was an absolute pleasure. They understood our vision for a cozy, boho-chic bedroom and brought it to life beautifully. The attention to detail is incredible!",
+      text: "Working with Bishwas and Bibek was an absolute pleasure. They understood our vision for a cozy, elegant bedroom and brought it to life beautifully. The attention to detail is incredible!",
       project: "Master Bedroom Design",
       image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150"
     },
@@ -22,7 +22,7 @@ export default function Testimonials() {
       name: "Anita Das",
       location: "Puri",
       rating: 5,
-      text: "The complete home interior design exceeded all our expectations. The bohemian aesthetic with modern functionality is exactly what we wanted. Highly recommend their services!",
+      text: "The complete home interior design exceeded all our expectations. The natural aesthetic with modern functionality is exactly what we wanted. Highly recommend their services!",
       project: "Complete Home Interior",
       image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150"
     },
@@ -30,7 +30,7 @@ export default function Testimonials() {
       name: "Vikram Singh",
       location: "Sambalpur",
       rating: 5,
-      text: "The manufacturing quality is outstanding! Our custom furniture pieces are not only beautiful but also incredibly well-crafted. The boho style fits perfectly with our lifestyle.",
+      text: "The manufacturing quality is outstanding! Our custom furniture pieces are not only beautiful but also incredibly well-crafted. The natural style fits perfectly with our lifestyle.",
       project: "Custom Furniture",
       image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150"
     },
@@ -38,7 +38,7 @@ export default function Testimonials() {
       name: "Sunita & Ramesh Kumar",
       location: "Rourkela",
       rating: 5,
-      text: "From concept to completion, the team was professional and creative. Our drawing room now has that perfect boho-chic vibe we've always dreamed of. Thank you, Serene Spaces!",
+      text: "From concept to completion, the team was professional and creative. Our drawing room now has that perfect elegant vibe we've always dreamed of. Thank you, Serene Spaces!",
       project: "Drawing Room Redesign",
       image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150"
     },
@@ -71,7 +71,7 @@ export default function Testimonials() {
             What Our Clients Say
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Discover why families across Odisha trust Serene Spaces to create their dream bohemian-inspired homes.
+            Discover why families across Odisha trust Serene Spaces to create their dream homes with natural elegance.
           </p>
         </div>
 
@@ -119,7 +119,7 @@ export default function Testimonials() {
               Ready to Transform Your Space?
             </h3>
             <p className="text-lg mb-6">
-              Join our happy clients and create your perfect bohemian home today.
+              Join our happy clients and create your perfect dream home today.
             </p>
             <button 
               onClick={() => {

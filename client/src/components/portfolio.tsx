@@ -17,7 +17,7 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
       description: "Bold design with brass accents"
     },
     {
-      image: "https://images.unsplash.com/photo-1556909114-b2b4fe7f6ac9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+      image: "https://images.unsplash.com/photo-1556909114-4f980ac66faa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
       title: "Rustic Farmhouse Kitchen",
       description: "Warm wood tones and natural textures"
     },
@@ -157,9 +157,9 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
     <section id="portfolio" className="py-20 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Our Boho Design Portfolio</h2>
+          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Our Design Portfolio</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Discover our stunning bohemian interior designs across different spaces. Each project reflects our love for natural materials, warm earth tones, and free-spirited living.
+            Discover our stunning interior designs across different spaces. Each project reflects our love for natural materials, warm earth tones, and elegant living.
           </p>
         </div>
 
@@ -172,7 +172,7 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
               className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-kitchen-design"
             >
-              Request Boho Kitchen →
+              Request Kitchen Design →
             </button>
           </div>
           <DesignGrid designs={kitchenDesigns} category="kitchen" />
@@ -187,7 +187,7 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
               className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-bedroom-design"
             >
-              Request Boho Bedroom →
+              Request Bedroom Design →
             </button>
           </div>
           <DesignGrid designs={bedroomDesigns} category="bedroom" />
@@ -202,7 +202,7 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
               className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-drawing-room-design"
             >
-              Request Boho Living Room →
+              Request Living Room Design →
             </button>
           </div>
           <DesignGrid designs={drawingRoomDesigns} category="drawing-room" />
@@ -217,7 +217,7 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
               className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-foyer-design"
             >
-              Request Boho Foyer →
+              Request Foyer Design →
             </button>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
