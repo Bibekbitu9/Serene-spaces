@@ -50,11 +50,21 @@
   --tracking-normal: 0em;
   --spacing: 0.25rem;
   
-  /* Custom design colors */
-  --navy: hsl(217 91% 24%);
-  --warm-gold: hsl(43 96% 48%);
-  --sage: hsl(159 78% 36%);
-  --warm-beige: hsl(49 100% 92%);
+  /* Boho theme colors */
+  --terracotta: hsl(16 85% 65%);
+  --sage-green: hsl(143 25% 55%);
+  --warm-cream: hsl(42 44% 90%);
+  --dusty-rose: hsl(345 37% 75%);
+  --burnt-orange: hsl(25 85% 55%);
+  --earthy-brown: hsl(30 25% 40%);
+  --soft-beige: hsl(48 30% 85%);
+  --deep-forest: hsl(160 30% 25%);
+  
+  /* Legacy colors for compatibility */
+  --navy: hsl(30 25% 40%);
+  --warm-gold: hsl(25 85% 55%);
+  --sage: hsl(143 25% 55%);
+  --warm-beige: hsl(48 30% 85%);
 }
 
 .dark {
@@ -116,6 +126,72 @@
 }
 
 @layer utilities {
+  /* Boho theme utilities */
+  .text-terracotta {
+    color: var(--terracotta);
+  }
+  
+  .bg-terracotta {
+    background-color: var(--terracotta);
+  }
+  
+  .text-sage-green {
+    color: var(--sage-green);
+  }
+  
+  .bg-sage-green {
+    background-color: var(--sage-green);
+  }
+  
+  .text-warm-cream {
+    color: var(--warm-cream);
+  }
+  
+  .bg-warm-cream {
+    background-color: var(--warm-cream);
+  }
+  
+  .text-dusty-rose {
+    color: var(--dusty-rose);
+  }
+  
+  .bg-dusty-rose {
+    background-color: var(--dusty-rose);
+  }
+  
+  .text-burnt-orange {
+    color: var(--burnt-orange);
+  }
+  
+  .bg-burnt-orange {
+    background-color: var(--burnt-orange);
+  }
+  
+  .text-earthy-brown {
+    color: var(--earthy-brown);
+  }
+  
+  .bg-earthy-brown {
+    background-color: var(--earthy-brown);
+  }
+  
+  .text-soft-beige {
+    color: var(--soft-beige);
+  }
+  
+  .bg-soft-beige {
+    background-color: var(--soft-beige);
+  }
+  
+  .text-deep-forest {
+    color: var(--deep-forest);
+  }
+  
+  .bg-deep-forest {
+    background-color: var(--deep-forest);
+  }
+  
+  /* Legacy utilities for compatibility */
   .text-navy {
     color: var(--navy);
   }

@@ -47,7 +47,8 @@ export class MemStorage implements IStorage {
     const request: CallbackRequest = { 
       ...insertRequest, 
       id, 
-      createdAt: new Date() 
+      createdAt: new Date(),
+      category: insertRequest.category || null
     };
     this.callbackRequests.set(id, request);
     return request;

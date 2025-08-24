@@ -71,9 +71,9 @@ export default function Contact() {
     <section id="contact" className="py-20 bg-gray-100">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy mb-4">Get In Touch</h2>
+          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Let's Create Your Boho Paradise</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Ready to transform your space? Contact us today for a free consultation and let's bring your vision to life.
+            Ready to transform your space into a bohemian sanctuary? Contact us today for a free consultation and let's bring your boho dreams to life.
           </p>
         </div>
 
@@ -84,45 +84,45 @@ export default function Contact() {
             
             <div className="space-y-6 mb-8">
               <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-warm-gold rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-terracotta rounded-lg flex items-center justify-center flex-shrink-0">
                   <MapPin className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg text-gray-800">Our Location</h4>
+                  <h4 className="font-semibold text-lg text-gray-800">Our Studio</h4>
                   <p className="text-gray-600">Badli, Bhawanipatna, Odisha, 766001</p>
                 </div>
               </div>
 
               <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-sage rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-sage-green rounded-lg flex items-center justify-center flex-shrink-0">
                   <Users className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg text-gray-800">Founded By</h4>
+                  <h4 className="font-semibold text-lg text-gray-800">Boho Design Experts</h4>
                   <p className="text-gray-600">Bishwas Pattnaik & Bibek Pattnaik</p>
-                  <p className="text-sm text-gray-500">Interior Design Specialists</p>
+                  <p className="text-sm text-gray-500">Bohemian Interior Specialists</p>
                 </div>
               </div>
 
               <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-navy rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-earthy-brown rounded-lg flex items-center justify-center flex-shrink-0">
                   <Clock className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg text-gray-800">Working Hours</h4>
+                  <h4 className="font-semibold text-lg text-gray-800">Studio Hours</h4>
                   <p className="text-gray-600">Monday - Saturday: 9:00 AM - 7:00 PM</p>
                   <p className="text-gray-600">Sunday: 10:00 AM - 5:00 PM</p>
                 </div>
               </div>
 
               <div className="flex items-start space-x-4">
-                <div className="w-12 h-12 bg-warm-gold rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-dusty-rose rounded-lg flex items-center justify-center flex-shrink-0">
                   <Phone className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg text-gray-800">Quick Contact</h4>
+                  <h4 className="font-semibold text-lg text-gray-800">Connect With Us</h4>
                   <p className="text-gray-600">+91 98765 43210</p>
-                  <p className="text-gray-600">info@serenespaces.com</p>
+                  <p className="text-gray-600">hello@serenespaces.com</p>
                 </div>
               </div>
             </div>
@@ -259,17 +259,17 @@ export default function Contact() {
               <Button 
                 type="submit" 
                 disabled={submitMutation.isPending}
-                className="w-full bg-gradient-to-r from-warm-gold to-yellow-500 text-white py-4 text-lg font-semibold hover:from-yellow-500 hover:to-warm-gold transition-all transform hover:scale-105 shadow-lg"
+                className="w-full bg-gradient-to-r from-terracotta to-burnt-orange text-white py-4 text-lg font-semibold hover:from-burnt-orange hover:to-terracotta transition-all transform hover:scale-105 shadow-lg"
                 data-testid="button-submit-callback-request"
               >
-                {submitMutation.isPending ? 'Submitting...' : 'Request Callback →'}
+                {submitMutation.isPending ? 'Submitting...' : 'Start My Boho Journey →'}
               </Button>
             </form>
 
-            <div className="mt-6 p-4 bg-warm-beige rounded-lg">
+            <div className="mt-6 p-4 bg-warm-cream rounded-lg">
               <p className="text-sm text-gray-600 flex items-center">
-                <Shield className="text-sage mr-2 w-4 h-4" />
-                Your information is secure and will only be used to contact you about your interior design project.
+                <Shield className="text-sage-green mr-2 w-4 h-4" />
+                Your information is secure and will only be used to contact you about your bohemian interior design journey.
               </p>
             </div>
           </div>

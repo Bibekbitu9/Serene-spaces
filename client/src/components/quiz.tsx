@@ -126,9 +126,9 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-lg p-8">
             <div className="text-center">
-              <Star className="mx-auto text-6xl text-warm-gold mb-6" />
+              <Star className="mx-auto text-6xl text-terracotta mb-6" />
               <h3 className="text-3xl font-bold text-gray-800 mb-4">
-                Your Style: <span className="text-warm-gold">{result.style}</span>
+                Your Boho Style: <span className="text-terracotta">{result.style}</span>
               </h3>
               <p className="text-lg text-gray-600 mb-8">
                 {result.description}
@@ -136,18 +136,18 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 
                   onClick={viewRecommendedDesigns}
-                  className="bg-warm-gold text-white hover:bg-yellow-500 transition-colors"
+                  className="bg-terracotta text-white hover:bg-burnt-orange transition-colors"
                   data-testid="button-view-recommended-designs"
                 >
-                  View Recommended Designs
+                  View Boho Designs
                 </Button>
                 <Button 
                   onClick={() => onOpenCallback?.(result.style)}
                   variant="outline"
-                  className="border-2 border-warm-gold text-warm-gold hover:bg-warm-gold hover:text-white transition-colors"
+                  className="border-2 border-sage-green text-sage-green hover:bg-sage-green hover:text-white transition-colors"
                   data-testid="button-get-personal-consultation"
                 >
-                  Get Personal Consultation
+                  Get Boho Consultation
                 </Button>
               </div>
             </div>
@@ -161,9 +161,9 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
     <section id="quiz" className="py-20 bg-gray-100">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy mb-4">Discover Your Design Style</h2>
+          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Discover Your Boho Style</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Take our interactive quiz to discover what interior design style suits you best. Get personalized recommendations from our experts.
+            Take our interactive quiz to discover what bohemian design style resonates with your soul. Get personalized recommendations from our boho experts.
           </p>
         </div>
 
@@ -181,17 +181,17 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
                     onClick={() => handleAnswerSelect(option.id)}
                     className={`p-6 border-2 rounded-xl transition-colors text-left ${
                       isSelected 
-                        ? 'border-warm-gold bg-warm-beige' 
-                        : 'border-gray-200 hover:border-warm-gold'
+                        ? 'border-terracotta bg-warm-cream' 
+                        : 'border-gray-200 hover:border-terracotta'
                     }`}
                     data-testid={`quiz-option-${option.id}`}
                   >
                     <div className="flex items-center space-x-4">
-                      <div className="text-2xl text-warm-gold">
+                      <div className="text-2xl text-terracotta">
                         {typeof IconComponent === 'function' ? (
                           <IconComponent />
                         ) : (
-                          <IconComponent className="w-8 h-8" />
+                          IconComponent && <IconComponent className="w-8 h-8" />
                         )}
                       </div>
                       <div>
@@ -220,7 +220,7 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
                 <div
                   key={index}
                   className={`w-3 h-3 rounded-full ${
-                    index <= currentQuestion ? 'bg-warm-gold' : 'bg-gray-300'
+                    index <= currentQuestion ? 'bg-terracotta' : 'bg-gray-300'
                   }`}
                 />
               ))}
@@ -228,7 +228,7 @@ export default function Quiz({ onOpenCallback }: QuizProps) {
             <Button
               onClick={nextQuestion}
               disabled={!answers[currentQuestion]}
-              className="bg-warm-gold text-white hover:bg-yellow-500 transition-colors disabled:opacity-50"
+              className="bg-terracotta text-white hover:bg-burnt-orange transition-colors disabled:opacity-50"
               data-testid="button-next-question"
             >
               {currentQuestion === questions.length - 1 ? (
