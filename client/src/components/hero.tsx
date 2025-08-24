@@ -18,37 +18,37 @@ export default function Hero({ onOpenCallback }: HeroProps) {
       <div 
         className="absolute inset-0 bg-cover bg-center" 
         style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')"
+          backgroundImage: "url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')"
         }}
       ></div>
       
       <div className="container mx-auto px-6 z-20 relative">
         <div className="max-w-3xl">
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-            Transform Your 
-            <span className="text-warm-gold"> Space</span>
-            <br />Into Something
-            <span className="text-sage"> Extraordinary</span>
+            Create Your 
+            <span className="text-terracotta"> Boho</span>
+            <br />Dream
+            <span className="text-sage-green"> Sanctuary</span>
           </h1>
           <p className="text-xl text-gray-200 mb-8 leading-relaxed">
-            Serene Spaces brings premium interior design to Odisha. Founded by Bishwas & Bibek Pattnaik, 
-            we create beautiful, functional spaces that reflect your unique style and personality.
+            Serene Spaces brings authentic bohemian interior design to Odisha. Founded by Bishwas & Bibek Pattnaik, 
+            we craft warm, earthy spaces that embrace natural beauty and free-spirited living.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button 
               onClick={scrollToPortfolio}
-              className="bg-warm-gold text-white px-8 py-4 text-lg font-semibold hover:bg-yellow-500 transition-all transform hover:scale-105"
+              className="bg-terracotta text-white px-8 py-4 text-lg font-semibold hover:bg-burnt-orange transition-all transform hover:scale-105"
               data-testid="button-explore-designs"
             >
-              Explore Our Designs
+              Explore Boho Designs
             </Button>
             <Button 
               onClick={onOpenCallback}
               variant="outline"
-              className="border-2 border-white text-white px-8 py-4 text-lg font-semibold hover:bg-white hover:text-gray-800 transition-all bg-transparent"
+              className="border-2 border-sage-green text-sage-green px-8 py-4 text-lg font-semibold hover:bg-sage-green hover:text-white transition-all bg-transparent"
               data-testid="button-free-consultation"
             >
-              Get Free Consultation
+              Book Free Consultation
             </Button>
           </div>
         </div>

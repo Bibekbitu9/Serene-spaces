@@ -61,7 +61,17 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
-        // Custom design colors
+        // Boho theme colors
+        "terracotta": "var(--terracotta)",
+        "sage-green": "var(--sage-green)",
+        "warm-cream": "var(--warm-cream)",
+        "dusty-rose": "var(--dusty-rose)",
+        "burnt-orange": "var(--burnt-orange)",
+        "earthy-brown": "var(--earthy-brown)",
+        "soft-beige": "var(--soft-beige)",
+        "deep-forest": "var(--deep-forest)",
+        
+        // Legacy colors for compatibility
         navy: "var(--navy)",
         "warm-gold": "var(--warm-gold)",
         sage: "var(--sage)",

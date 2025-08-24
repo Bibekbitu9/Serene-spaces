@@ -69,44 +69,44 @@ export default function Manufacturing() {
     <section id="manufacturing" className="py-20 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy mb-4">Our Manufacturing Excellence</h2>
+          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Artisan Craftsmanship & Manufacturing</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            State-of-the-art manufacturing facilities with modern machinery ensure precise craftsmanship and superior quality in every project.
+            Our workshop combines traditional craftsmanship with modern techniques to create beautiful, sustainable bohemian furniture using natural materials and artisan skills.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
           <div>
-            <h3 className="text-3xl font-bold text-gray-800 mb-6">Precision Manufacturing</h3>
+            <h3 className="text-3xl font-bold text-gray-800 mb-6">Sustainable Craftsmanship</h3>
             <p className="text-lg text-gray-600 mb-6">
-              Our advanced manufacturing unit in Badli, Bhawanipatna is equipped with cutting-edge technology and operated by skilled craftsmen who bring decades of experience to every project.
+              Our artisan workshop in Badli, Bhawanipatna blends traditional woodworking techniques with modern tools. Skilled craftsmen with decades of experience create each piece by hand, using sustainable materials and time-honored methods.
             </p>
             <div className="space-y-4">
               <div className="flex items-center space-x-4">
-                <div className="w-12 h-12 bg-warm-gold rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 bg-terracotta rounded-lg flex items-center justify-center">
                   <Cog className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">CNC Precision Cutting</h4>
-                  <p className="text-gray-600">Computer-controlled cutting for perfect dimensions</p>
+                  <h4 className="font-semibold text-lg">Handcrafted Precision</h4>
+                  <p className="text-gray-600">Traditional techniques meet modern precision tools</p>
                 </div>
               </div>
               <div className="flex items-center space-x-4">
-                <div className="w-12 h-12 bg-sage rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 bg-sage-green rounded-lg flex items-center justify-center">
                   <Bolt className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">Custom Fabrication</h4>
-                  <p className="text-gray-600">Tailored manufacturing for unique designs</p>
+                  <h4 className="font-semibold text-lg">Sustainable Materials</h4>
+                  <p className="text-gray-600">Reclaimed wood, natural fibers, and eco-friendly finishes</p>
                 </div>
               </div>
               <div className="flex items-center space-x-4">
-                <div className="w-12 h-12 bg-navy rounded-lg flex items-center justify-center">
+                <div className="w-12 h-12 bg-earthy-brown rounded-lg flex items-center justify-center">
                   <CheckCircle className="text-white text-xl" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-lg">Quality Assurance</h4>
-                  <p className="text-gray-600">Rigorous testing at every stage of production</p>
+                  <h4 className="font-semibold text-lg">Artisan Quality</h4>
+                  <p className="text-gray-600">Each piece hand-finished with attention to detail</p>
                 </div>
               </div>
             </div>
@@ -123,7 +123,7 @@ export default function Manufacturing() {
 
         {/* Manufacturing Equipment Gallery */}
         <div className="mb-12">
-          <h3 className="text-3xl font-bold text-gray-800 mb-8 text-center">Our Advanced Machinery</h3>
+          <h3 className="text-3xl font-bold text-gray-800 mb-8 text-center">Our Artisan Tools & Equipment</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {equipment.map((item, index) => (
               <div key={index} className="group cursor-pointer transform transition-all hover:scale-105">
@@ -166,15 +166,15 @@ export default function Manufacturing() {
 
         {/* Call to Action */}
         <div className="text-center">
-          <div className="bg-gradient-to-r from-navy to-sage rounded-2xl p-8 text-white">
-            <h3 className="text-3xl font-bold mb-4">Experience Our Manufacturing Excellence</h3>
-            <p className="text-xl mb-6">Visit our facility and see how we create beautiful, durable furniture with precision and care.</p>
+          <div className="bg-gradient-to-r from-terracotta to-burnt-orange rounded-2xl p-8 text-white">
+            <h3 className="text-3xl font-bold mb-4">Visit Our Artisan Workshop</h3>
+            <p className="text-xl mb-6">Experience the magic of traditional craftsmanship and see how we create beautiful, sustainable boho furniture by hand.</p>
             <Button 
               onClick={scheduleFactoryVisit}
-              className="bg-warm-gold text-white hover:bg-yellow-500 transition-colors"
+              className="bg-white text-terracotta hover:bg-soft-beige transition-colors font-semibold"
               data-testid="button-schedule-factory-visit"
             >
-              Schedule Factory Visit
+              Schedule Workshop Visit
             </Button>
           </div>
         </div>

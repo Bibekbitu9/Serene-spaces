@@ -139,7 +139,7 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
             />
             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
               <button 
-                className="text-white text-lg font-semibold bg-warm-gold px-6 py-2 rounded-lg"
+                className="text-white text-lg font-semibold bg-terracotta px-6 py-2 rounded-lg"
                 data-testid={`button-view-details-${category}-${index}`}
               >
                 View Details
@@ -157,9 +157,9 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
     <section id="portfolio" className="py-20 bg-white">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy mb-4">Our Design Portfolio</h2>
+          <h2 className="text-4xl font-bold text-earthy-brown mb-4">Our Boho Design Portfolio</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Discover our stunning interior designs across different spaces. Each project reflects our commitment to excellence and attention to detail.
+            Discover our stunning bohemian interior designs across different spaces. Each project reflects our love for natural materials, warm earth tones, and free-spirited living.
           </p>
         </div>
 
@@ -169,10 +169,10 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
             <h3 className="text-3xl font-bold text-gray-800">Kitchen Designs</h3>
             <button 
               onClick={() => onOpenCallback?.('kitchen')}
-              className="text-warm-gold hover:text-yellow-500 font-semibold"
+              className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-kitchen-design"
             >
-              Request Kitchen Design →
+              Request Boho Kitchen →
             </button>
           </div>
           <DesignGrid designs={kitchenDesigns} category="kitchen" />
@@ -184,10 +184,10 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
             <h3 className="text-3xl font-bold text-gray-800">Bedroom Designs</h3>
             <button 
               onClick={() => onOpenCallback?.('bedroom')}
-              className="text-warm-gold hover:text-yellow-500 font-semibold"
+              className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-bedroom-design"
             >
-              Request Bedroom Design →
+              Request Boho Bedroom →
             </button>
           </div>
           <DesignGrid designs={bedroomDesigns} category="bedroom" />
@@ -199,10 +199,10 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
             <h3 className="text-3xl font-bold text-gray-800">Drawing Room Designs</h3>
             <button 
               onClick={() => onOpenCallback?.('drawing-room')}
-              className="text-warm-gold hover:text-yellow-500 font-semibold"
+              className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-drawing-room-design"
             >
-              Request Drawing Room Design →
+              Request Boho Living Room →
             </button>
           </div>
           <DesignGrid designs={drawingRoomDesigns} category="drawing-room" />
@@ -214,10 +214,10 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
             <h3 className="text-3xl font-bold text-gray-800">Foyer & Entrance Designs</h3>
             <button 
               onClick={() => onOpenCallback?.('foyer')}
-              className="text-warm-gold hover:text-yellow-500 font-semibold"
+              className="text-terracotta hover:text-burnt-orange font-semibold"
               data-testid="button-request-foyer-design"
             >
-              Request Foyer Design →
+              Request Boho Foyer →
             </button>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -231,7 +231,7 @@ export default function Portfolio({ onOpenCallback }: PortfolioProps) {
                   />
                   <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                     <button 
-                      className="text-white text-lg font-semibold bg-warm-gold px-6 py-2 rounded-lg"
+                      className="text-white text-lg font-semibold bg-terracotta px-6 py-2 rounded-lg"
                       data-testid={`button-view-details-foyer-${index}`}
                     >
                       View Details

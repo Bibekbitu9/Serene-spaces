@@ -34,57 +34,64 @@ export default function Header({ onOpenCallback }: HeaderProps) {
       <nav className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-gradient-to-r from-navy to-sage rounded-lg flex items-center justify-center">
+            <div className="w-10 h-10 bg-gradient-to-r from-terracotta to-burnt-orange rounded-lg flex items-center justify-center">
               <Home className="text-white text-xl" />
             </div>
             <div>
-              <h1 className="text-2xl font-bold text-navy">Serene Spaces</h1>
-              <p className="text-sm text-gray-500">Interior Design Studio</p>
+              <h1 className="text-2xl font-bold text-earthy-brown">Serene Spaces</h1>
+              <p className="text-sm text-sage-green">Bohemian Interior Design</p>
             </div>
           </div>
           
           <div className="hidden md:flex items-center space-x-8">
             <button 
               onClick={() => scrollToSection('home')} 
-              className="text-gray-700 hover:text-navy transition-colors"
+              className="text-gray-700 hover:text-terracotta transition-colors"
               data-testid="nav-home"
             >
               Home
             </button>
             <button 
               onClick={() => scrollToSection('portfolio')} 
-              className="text-gray-700 hover:text-navy transition-colors"
+              className="text-gray-700 hover:text-terracotta transition-colors"
               data-testid="nav-portfolio"
             >
               Portfolio
             </button>
             <button 
-              onClick={() => scrollToSection('quiz')} 
-              className="text-gray-700 hover:text-navy transition-colors"
-              data-testid="nav-quiz"
+              onClick={() => scrollToSection('case-studies')} 
+              className="text-gray-700 hover:text-terracotta transition-colors"
+              data-testid="nav-case-studies"
             >
-              Design Quiz
+              Case Studies
             </button>
             <button 
-              onClick={() => scrollToSection('manufacturing')} 
-              className="text-gray-700 hover:text-navy transition-colors"
-              data-testid="nav-manufacturing"
+              onClick={() => scrollToSection('consultation')} 
+              className="text-gray-700 hover:text-terracotta transition-colors"
+              data-testid="nav-consultation"
             >
-              Manufacturing
+              Consultation
+            </button>
+            <button 
+              onClick={() => scrollToSection('cost-calculator')} 
+              className="text-gray-700 hover:text-terracotta transition-colors"
+              data-testid="nav-calculator"
+            >
+              Calculator
             </button>
             <button 
               onClick={() => scrollToSection('contact')} 
-              className="text-gray-700 hover:text-navy transition-colors"
+              className="text-gray-700 hover:text-terracotta transition-colors"
               data-testid="nav-contact"
             >
               Contact
             </button>
             <Button 
               onClick={onOpenCallback}
-              className="bg-warm-gold text-white hover:bg-yellow-500 transition-colors"
+              className="bg-terracotta text-white hover:bg-burnt-orange transition-colors"
               data-testid="button-request-callback"
             >
-              Request Callback
+              Book Now
             </Button>
           </div>
           
@@ -103,45 +110,52 @@ export default function Header({ onOpenCallback }: HeaderProps) {
             <div className="flex flex-col space-y-4 mt-4">
               <button 
                 onClick={() => scrollToSection('home')} 
-                className="text-gray-700 hover:text-navy transition-colors text-left"
+                className="text-gray-700 hover:text-terracotta transition-colors text-left"
                 data-testid="nav-mobile-home"
               >
                 Home
               </button>
               <button 
                 onClick={() => scrollToSection('portfolio')} 
-                className="text-gray-700 hover:text-navy transition-colors text-left"
+                className="text-gray-700 hover:text-terracotta transition-colors text-left"
                 data-testid="nav-mobile-portfolio"
               >
                 Portfolio
               </button>
               <button 
-                onClick={() => scrollToSection('quiz')} 
-                className="text-gray-700 hover:text-navy transition-colors text-left"
-                data-testid="nav-mobile-quiz"
+                onClick={() => scrollToSection('case-studies')} 
+                className="text-gray-700 hover:text-terracotta transition-colors text-left"
+                data-testid="nav-mobile-case-studies"
               >
-                Design Quiz
+                Case Studies
               </button>
               <button 
-                onClick={() => scrollToSection('manufacturing')} 
-                className="text-gray-700 hover:text-navy transition-colors text-left"
-                data-testid="nav-mobile-manufacturing"
+                onClick={() => scrollToSection('consultation')} 
+                className="text-gray-700 hover:text-terracotta transition-colors text-left"
+                data-testid="nav-mobile-consultation"
               >
-                Manufacturing
+                Consultation
+              </button>
+              <button 
+                onClick={() => scrollToSection('cost-calculator')} 
+                className="text-gray-700 hover:text-terracotta transition-colors text-left"
+                data-testid="nav-mobile-calculator"
+              >
+                Calculator
               </button>
               <button 
                 onClick={() => scrollToSection('contact')} 
-                className="text-gray-700 hover:text-navy transition-colors text-left"
+                className="text-gray-700 hover:text-terracotta transition-colors text-left"
                 data-testid="nav-mobile-contact"
               >
                 Contact
               </button>
               <Button 
                 onClick={onOpenCallback}
-                className="bg-warm-gold text-white hover:bg-yellow-500 transition-colors w-full"
+                className="bg-terracotta text-white hover:bg-burnt-orange transition-colors w-full"
                 data-testid="button-mobile-request-callback"
               >
-                Request Callback
+                Book Now
               </Button>
             </div>
           </div>
